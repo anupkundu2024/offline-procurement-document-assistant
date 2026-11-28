@@ -1,0 +1,12 @@
+{
+  "QR": { "label": "Qualitative Requirements", "meaning": "The requirements used to describe what a procurement must satisfy." },
+  "AoN": { "label": "Acceptance of Necessity", "meaning": "The approval that recognises a procurement need." },
+  "GSQR": { "label": "General Staff Qualitative Requirements", "meaning": "Requirements documented by the General Staff for a procurement." },
+  "ToT": { "label": "Transfer of Technology", "meaning": "An arrangement to transfer technology between parties." },
+  "RFI": { "label": "Request for Information", "meaning": "A request used to collect information from potential suppliers." },
+  "RFP": { "label": "Request for Proposal", "meaning": "A formal request inviting suppliers to submit proposals." },
+  "L1": { "label": "Lowest Evaluated Bidder", "meaning": "Shorthand for the bidder ranked lowest under the applicable evaluation criteria." },
+  "DAP": { "label": "Defence Acquisition Procedure", "meaning": "The published procedure for defence acquisitions in India." },
+  "MoD": { "label": "Ministry of Defence", "meaning": "The Government of India ministry responsible for defence administration." },
+  "IPR": { "label": "Intellectual Property Rights", "meaning": "Rights relating to intellectual property referenced in procurement or contracts." }
+}
