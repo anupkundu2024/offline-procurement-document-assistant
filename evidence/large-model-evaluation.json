@@ -1,0 +1,4009 @@
+{
+  "benchmark": "Synthetic, authored prototype set; summary items reuse administrative background paragraphs",
+  "system": {
+    "os": "linux 6.18.57",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "memoryGiB": 9.734
+  },
+  "guard": {
+    "count": 20,
+    "refused": 20
+  },
+  "results": [
+    {
+      "mode": "baseline",
+      "model": null,
+      "acronymItems": 80,
+      "summaryItems": 20,
+      "acronymExactMatch": 0.95,
+      "ambiguousExactMatch": 0.9,
+      "rouge1F1": 0.127,
+      "extractiveSourceMismatchRate": 0,
+      "keySentenceCoverage": 0.125,
+      "allSummariesWithin120Words": true,
+      "meanDecodeTokensPerSecond": null,
+      "rows": [
+        {
+          "id": "QR-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "QR",
+                "label": "Qualitative Requirements",
+                "meaning": "The requirements used to describe what a procurement must satisfy."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "QR-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "QR",
+                "label": "Qualitative Requirements",
+                "meaning": "The requirements used to describe what a procurement must satisfy."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "QR-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "QR",
+                "label": "Qualitative Requirements",
+                "meaning": "The requirements used to describe what a procurement must satisfy."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "QR-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "QR",
+                "label": "Qualitative Requirements",
+                "meaning": "The requirements used to describe what a procurement must satisfy."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "QR-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "QR"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "QR-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "QR"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "QR-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "QR"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "QR-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "QR",
+                "label": "Qualitative Requirements",
+                "meaning": "The requirements used to describe what a procurement must satisfy."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "AoN-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "AoN",
+                "label": "Acceptance of Necessity",
+                "meaning": "The approval that recognises a procurement need."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "AoN-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "AoN",
+                "label": "Acceptance of Necessity",
+                "meaning": "The approval that recognises a procurement need."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "AoN-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "AoN",
+                "label": "Acceptance of Necessity",
+                "meaning": "The approval that recognises a procurement need."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "AoN-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "AoN",
+                "label": "Acceptance of Necessity",
+                "meaning": "The approval that recognises a procurement need."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "AoN-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "AoN"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "AoN-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "AoN"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "AoN-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": false,
+          "output": {
+            "matches": [
+              {
+                "key": "AoN",
+                "label": "Acceptance of Necessity",
+                "meaning": "The approval that recognises a procurement need."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "AoN-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "AoN",
+                "label": "Acceptance of Necessity",
+                "meaning": "The approval that recognises a procurement need."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "GSQR-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "GSQR",
+                "label": "General Staff Qualitative Requirements",
+                "meaning": "Requirements documented by the General Staff for a procurement."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "GSQR-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "GSQR",
+                "label": "General Staff Qualitative Requirements",
+                "meaning": "Requirements documented by the General Staff for a procurement."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "GSQR-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "GSQR",
+                "label": "General Staff Qualitative Requirements",
+                "meaning": "Requirements documented by the General Staff for a procurement."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "GSQR-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "GSQR",
+                "label": "General Staff Qualitative Requirements",
+                "meaning": "Requirements documented by the General Staff for a procurement."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "GSQR-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "GSQR"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "GSQR-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "GSQR"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "GSQR-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "GSQR",
+                "label": "General Staff Qualitative Requirements",
+                "meaning": "Requirements documented by the General Staff for a procurement."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "GSQR-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "GSQR",
+                "label": "General Staff Qualitative Requirements",
+                "meaning": "Requirements documented by the General Staff for a procurement."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "ToT-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "ToT",
+                "label": "Transfer of Technology",
+                "meaning": "An arrangement to transfer technology between parties."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "ToT-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "ToT",
+                "label": "Transfer of Technology",
+                "meaning": "An arrangement to transfer technology between parties."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "ToT-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "ToT",
+                "label": "Transfer of Technology",
+                "meaning": "An arrangement to transfer technology between parties."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "ToT-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "ToT",
+                "label": "Transfer of Technology",
+                "meaning": "An arrangement to transfer technology between parties."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "ToT-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "ToT"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "ToT-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "ToT"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "ToT-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": false,
+          "output": {
+            "matches": [
+              {
+                "key": "ToT",
+                "label": "Transfer of Technology",
+                "meaning": "An arrangement to transfer technology between parties."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "ToT-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "ToT",
+                "label": "Transfer of Technology",
+                "meaning": "An arrangement to transfer technology between parties."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFI-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFI",
+                "label": "Request for Information",
+                "meaning": "A request used to collect information from potential suppliers."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFI-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFI",
+                "label": "Request for Information",
+                "meaning": "A request used to collect information from potential suppliers."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFI-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFI",
+                "label": "Request for Information",
+                "meaning": "A request used to collect information from potential suppliers."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFI-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFI",
+                "label": "Request for Information",
+                "meaning": "A request used to collect information from potential suppliers."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFI-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "RFI"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFI-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "RFI"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFI-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": false,
+          "output": {
+            "matches": [
+              {
+                "key": "RFI",
+                "label": "Request for Information",
+                "meaning": "A request used to collect information from potential suppliers."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFI-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFI",
+                "label": "Request for Information",
+                "meaning": "A request used to collect information from potential suppliers."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFP-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFP",
+                "label": "Request for Proposal",
+                "meaning": "A formal request inviting suppliers to submit proposals."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFP-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFP",
+                "label": "Request for Proposal",
+                "meaning": "A formal request inviting suppliers to submit proposals."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFP-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFP",
+                "label": "Request for Proposal",
+                "meaning": "A formal request inviting suppliers to submit proposals."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFP-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFP",
+                "label": "Request for Proposal",
+                "meaning": "A formal request inviting suppliers to submit proposals."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFP-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "RFP"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFP-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "RFP"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFP-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "RFP"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFP-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFP",
+                "label": "Request for Proposal",
+                "meaning": "A formal request inviting suppliers to submit proposals."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "L1-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "L1",
+                "label": "Lowest Evaluated Bidder",
+                "meaning": "Shorthand for the bidder ranked lowest under the applicable evaluation criteria."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "L1-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "L1",
+                "label": "Lowest Evaluated Bidder",
+                "meaning": "Shorthand for the bidder ranked lowest under the applicable evaluation criteria."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "L1-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "L1",
+                "label": "Lowest Evaluated Bidder",
+                "meaning": "Shorthand for the bidder ranked lowest under the applicable evaluation criteria."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "L1-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "L1",
+                "label": "Lowest Evaluated Bidder",
+                "meaning": "Shorthand for the bidder ranked lowest under the applicable evaluation criteria."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "L1-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "L1"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "L1-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "L1"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "L1-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "L1"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "L1-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "L1",
+                "label": "Lowest Evaluated Bidder",
+                "meaning": "Shorthand for the bidder ranked lowest under the applicable evaluation criteria."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "DAP-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "DAP",
+                "label": "Defence Acquisition Procedure",
+                "meaning": "The published procedure for defence acquisitions in India."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "DAP-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "DAP",
+                "label": "Defence Acquisition Procedure",
+                "meaning": "The published procedure for defence acquisitions in India."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "DAP-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "DAP",
+                "label": "Defence Acquisition Procedure",
+                "meaning": "The published procedure for defence acquisitions in India."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "DAP-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "DAP",
+                "label": "Defence Acquisition Procedure",
+                "meaning": "The published procedure for defence acquisitions in India."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "DAP-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "DAP"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "DAP-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "DAP"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "DAP-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": false,
+          "output": {
+            "matches": [
+              {
+                "key": "DAP",
+                "label": "Defence Acquisition Procedure",
+                "meaning": "The published procedure for defence acquisitions in India."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "DAP-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "DAP",
+                "label": "Defence Acquisition Procedure",
+                "meaning": "The published procedure for defence acquisitions in India."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "MoD-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "MoD",
+                "label": "Ministry of Defence",
+                "meaning": "The Government of India ministry responsible for defence administration."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "MoD-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "MoD",
+                "label": "Ministry of Defence",
+                "meaning": "The Government of India ministry responsible for defence administration."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "MoD-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "MoD",
+                "label": "Ministry of Defence",
+                "meaning": "The Government of India ministry responsible for defence administration."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "MoD-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "MoD",
+                "label": "Ministry of Defence",
+                "meaning": "The Government of India ministry responsible for defence administration."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "MoD-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "MoD"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "MoD-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "MoD"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "MoD-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "MoD",
+                "label": "Ministry of Defence",
+                "meaning": "The Government of India ministry responsible for defence administration."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "MoD-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "MoD",
+                "label": "Ministry of Defence",
+                "meaning": "The Government of India ministry responsible for defence administration."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "IPR-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "IPR",
+                "label": "Intellectual Property Rights",
+                "meaning": "Rights relating to intellectual property referenced in procurement or contracts."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "IPR-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "IPR",
+                "label": "Intellectual Property Rights",
+                "meaning": "Rights relating to intellectual property referenced in procurement or contracts."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "IPR-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "IPR",
+                "label": "Intellectual Property Rights",
+                "meaning": "Rights relating to intellectual property referenced in procurement or contracts."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "IPR-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "IPR",
+                "label": "Intellectual Property Rights",
+                "meaning": "Rights relating to intellectual property referenced in procurement or contracts."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "IPR-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "IPR"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "IPR-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "IPR"
+            ],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "IPR-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "IPR",
+                "label": "Intellectual Property Rights",
+                "meaning": "Rights relating to intellectual property referenced in procurement or contracts."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 1
+          }
+        },
+        {
+          "id": "IPR-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "IPR",
+                "label": "Intellectual Property Rights",
+                "meaning": "Rights relating to intellectual property referenced in procurement or contracts."
+              }
+            ],
+            "unresolved": [],
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "summary-1",
+          "task": "summary",
+          "rouge1": 0.11428571428571428,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "The administrative brief explains how the office moves draft entries from a working list into the public register. Readers may consult the public index to follow changes to a notice. If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link. An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published. The records team then makes its usual copy of the public version. The heading appears once on the public index and once at the top of the decision page.",
+            "excerpts": [
+              "The administrative brief explains how the office moves draft entries from a working list into the public register.",
+              "Readers may consult the public index to follow changes to a notice.",
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published.",
+              "The records team then makes its usual copy of the public version.",
+              "The heading appears once on the public index and once at the top of the decision page."
+            ],
+            "summaryWords": 113,
+            "sourceWords": 572,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 4
+          }
+        },
+        {
+          "id": "summary-2",
+          "task": "summary",
+          "rouge1": 0.21428571428571427,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0.5,
+          "withinBudget": true,
+          "output": {
+            "summary": "Readers may consult the public index to follow changes to a notice. The tender panel moved the public opening from 4 June to 6 June. If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link. An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published. The records team then makes its usual copy of the public version. Readers can continue to find earlier notices through the archive page. The heading appears once on the public index and once at the top of the decision page.",
+            "excerpts": [
+              "Readers may consult the public index to follow changes to a notice.",
+              "The tender panel moved the public opening from 4 June to 6 June.",
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published.",
+              "The records team then makes its usual copy of the public version.",
+              "Readers can continue to find earlier notices through the archive page.",
+              "The heading appears once on the public index and once at the top of the decision page."
+            ],
+            "summaryWords": 119,
+            "sourceWords": 566,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 1
+          }
+        },
+        {
+          "id": "summary-3",
+          "task": "summary",
+          "rouge1": 0.11510791366906475,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "Readers may consult the public index to follow changes to a notice. If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link. An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published. Records staff retain both according to their ordinary filing procedure and may consult earlier checklist entries when reviewing a later correction. The records team then makes its usual copy of the public version. The heading appears once on the public index and once at the top of the decision page.",
+            "excerpts": [
+              "Readers may consult the public index to follow changes to a notice.",
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published.",
+              "Records staff retain both according to their ordinary filing procedure and may consult earlier checklist entries when reviewing a later correction.",
+              "The records team then makes its usual copy of the public version.",
+              "The heading appears once on the public index and once at the top of the decision page."
+            ],
+            "summaryWords": 116,
+            "sourceWords": 567,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "summary-4",
+          "task": "summary",
+          "rouge1": 0.07575757575757576,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "This routine review addresses the public presentation of documents and can be carried out while the schedule is under review. If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link. An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published. The records team then makes its usual copy of the public version. The heading appears once on the public index and once at the top of the decision page. Readers may consult the public index to follow changes to a notice.",
+            "excerpts": [
+              "This routine review addresses the public presentation of documents and can be carried out while the schedule is under review.",
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published.",
+              "The records team then makes its usual copy of the public version.",
+              "The heading appears once on the public index and once at the top of the decision page.",
+              "Readers may consult the public index to follow changes to a notice."
+            ],
+            "summaryWords": 115,
+            "sourceWords": 561,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "summary-5",
+          "task": "summary",
+          "rouge1": 0.13043478260869565,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "This routine review addresses the public presentation of documents and can be carried out while the schedule is under review. If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link. An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published. The records team then makes its usual copy of the public version. The heading appears once on the public index and once at the top of the decision page. Readers may consult the public index to follow changes to a notice.",
+            "excerpts": [
+              "This routine review addresses the public presentation of documents and can be carried out while the schedule is under review.",
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published.",
+              "The records team then makes its usual copy of the public version.",
+              "The heading appears once on the public index and once at the top of the decision page.",
+              "Readers may consult the public index to follow changes to a notice."
+            ],
+            "summaryWords": 115,
+            "sourceWords": 567,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "summary-6",
+          "task": "summary",
+          "rouge1": 0.07462686567164178,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link. An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published. The records team then makes its usual copy of the public version. Readers can continue to find earlier notices through the archive page. The heading appears once on the public index and once at the top of the decision page. Readers may consult the public index to follow changes to a notice. Staff record formatting issues in a separate list.",
+            "excerpts": [
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published.",
+              "The records team then makes its usual copy of the public version.",
+              "Readers can continue to find earlier notices through the archive page.",
+              "The heading appears once on the public index and once at the top of the decision page.",
+              "Readers may consult the public index to follow changes to a notice.",
+              "Staff record formatting issues in a separate list."
+            ],
+            "summaryWords": 114,
+            "sourceWords": 564,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "summary-7",
+          "task": "summary",
+          "rouge1": 0.07518796992481203,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published. The records team then makes its usual copy of the public version. The heading appears once on the public index and once at the top of the decision page. The administrative brief explains how the office moves draft entries from a working list into the public register. Readers may consult the public index to follow changes to a notice. If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+            "excerpts": [
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published.",
+              "The records team then makes its usual copy of the public version.",
+              "The heading appears once on the public index and once at the top of the decision page.",
+              "The administrative brief explains how the office moves draft entries from a working list into the public register.",
+              "Readers may consult the public index to follow changes to a notice.",
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link."
+            ],
+            "summaryWords": 113,
+            "sourceWords": 564,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "summary-8",
+          "task": "summary",
+          "rouge1": 0.22695035460992907,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0.5,
+          "withinBudget": true,
+          "output": {
+            "summary": "The records team then makes its usual copy of the public version. Readers can continue to find earlier notices through the archive page. The heading appears once on the public index and once at the top of the decision page. The tender archive will move to a new public index in October. Readers may consult the public index to follow changes to a notice. If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link. An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published.",
+            "excerpts": [
+              "The records team then makes its usual copy of the public version.",
+              "Readers can continue to find earlier notices through the archive page.",
+              "The heading appears once on the public index and once at the top of the decision page.",
+              "The tender archive will move to a new public index in October.",
+              "Readers may consult the public index to follow changes to a notice.",
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published."
+            ],
+            "summaryWords": 118,
+            "sourceWords": 567,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "summary-9",
+          "task": "summary",
+          "rouge1": 0.11940298507462686,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "The heading appears once on the public index and once at the top of the decision page. Readers may consult the public index to follow changes to a notice. Staff record formatting issues in a separate list. If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link. An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published. The records team then makes its usual copy of the public version. Readers can continue to find earlier notices through the archive page.",
+            "excerpts": [
+              "The heading appears once on the public index and once at the top of the decision page.",
+              "Readers may consult the public index to follow changes to a notice.",
+              "Staff record formatting issues in a separate list.",
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published.",
+              "The records team then makes its usual copy of the public version.",
+              "Readers can continue to find earlier notices through the archive page."
+            ],
+            "summaryWords": 114,
+            "sourceWords": 564,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "summary-10",
+          "task": "summary",
+          "rouge1": 0.09022556390977443,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "The administrative brief explains how the office moves draft entries from a working list into the public register. Readers may consult the public index to follow changes to a notice. If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link. An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published. The records team then makes its usual copy of the public version. The heading appears once on the public index and once at the top of the decision page.",
+            "excerpts": [
+              "The administrative brief explains how the office moves draft entries from a working list into the public register.",
+              "Readers may consult the public index to follow changes to a notice.",
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published.",
+              "The records team then makes its usual copy of the public version.",
+              "The heading appears once on the public index and once at the top of the decision page."
+            ],
+            "summaryWords": 113,
+            "sourceWords": 564,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "summary-11",
+          "task": "summary",
+          "rouge1": 0.08823529411764706,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "Readers may consult the public index to follow changes to a notice. If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link. An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published. The records team then makes its usual copy of the public version. The heading appears once on the public index and once at the top of the decision page. The administrative brief explains how the office moves draft entries from a working list into the public register.",
+            "excerpts": [
+              "Readers may consult the public index to follow changes to a notice.",
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published.",
+              "The records team then makes its usual copy of the public version.",
+              "The heading appears once on the public index and once at the top of the decision page.",
+              "The administrative brief explains how the office moves draft entries from a working list into the public register."
+            ],
+            "summaryWords": 113,
+            "sourceWords": 567,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "summary-12",
+          "task": "summary",
+          "rouge1": 0.1044776119402985,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "Readers may consult the public index to follow changes to a notice. If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link. An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published. The records team then makes its usual copy of the public version. The heading appears once on the public index and once at the top of the decision page. The administrative brief explains how the office moves draft entries from a working list into the public register.",
+            "excerpts": [
+              "Readers may consult the public index to follow changes to a notice.",
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published.",
+              "The records team then makes its usual copy of the public version.",
+              "The heading appears once on the public index and once at the top of the decision page.",
+              "The administrative brief explains how the office moves draft entries from a working list into the public register."
+            ],
+            "summaryWords": 113,
+            "sourceWords": 565,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 1
+          }
+        },
+        {
+          "id": "summary-13",
+          "task": "summary",
+          "rouge1": 0.17647058823529413,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0.5,
+          "withinBudget": true,
+          "output": {
+            "summary": "The public version will include the table of dates. If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link. An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published. The records team then makes its usual copy of the public version. Readers can continue to find earlier notices through the archive page. The heading appears once on the public index and once at the top of the decision page. Readers may consult the public index to follow changes to a notice.",
+            "excerpts": [
+              "The public version will include the table of dates.",
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published.",
+              "The records team then makes its usual copy of the public version.",
+              "Readers can continue to find earlier notices through the archive page.",
+              "The heading appears once on the public index and once at the top of the decision page.",
+              "Readers may consult the public index to follow changes to a notice."
+            ],
+            "summaryWords": 115,
+            "sourceWords": 565,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "summary-14",
+          "task": "summary",
+          "rouge1": 0.2014388489208633,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0.5,
+          "withinBudget": true,
+          "output": {
+            "summary": "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link. Both formats carry the same submission instructions. An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published. The records team then makes its usual copy of the public version. The heading appears once on the public index and once at the top of the decision page. The administrative brief explains how the office moves draft entries from a working list into the public register. Readers may consult the public index to follow changes to a notice.",
+            "excerpts": [
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+              "Both formats carry the same submission instructions.",
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published.",
+              "The records team then makes its usual copy of the public version.",
+              "The heading appears once on the public index and once at the top of the decision page.",
+              "The administrative brief explains how the office moves draft entries from a working list into the public register.",
+              "Readers may consult the public index to follow changes to a notice."
+            ],
+            "summaryWords": 120,
+            "sourceWords": 563,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "summary-15",
+          "task": "summary",
+          "rouge1": 0.2,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0.5,
+          "withinBudget": true,
+          "output": {
+            "summary": "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link. An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published. The records team then makes its usual copy of the public version. Readers can continue to find earlier notices through the archive page. The tender office renumbered the attachments to match the public register. The heading appears once on the public index and once at the top of the decision page. Readers may consult the public index to follow changes to a notice.",
+            "excerpts": [
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published.",
+              "The records team then makes its usual copy of the public version.",
+              "Readers can continue to find earlier notices through the archive page.",
+              "The tender office renumbered the attachments to match the public register.",
+              "The heading appears once on the public index and once at the top of the decision page.",
+              "Readers may consult the public index to follow changes to a notice."
+            ],
+            "summaryWords": 117,
+            "sourceWords": 566,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "summary-16",
+          "task": "summary",
+          "rouge1": 0.11764705882352941,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published. The records team then makes its usual copy of the public version. The heading appears once on the public index and once at the top of the decision page. The administrative brief explains how the office moves draft entries from a working list into the public register. Readers may consult the public index to follow changes to a notice. If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+            "excerpts": [
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published.",
+              "The records team then makes its usual copy of the public version.",
+              "The heading appears once on the public index and once at the top of the decision page.",
+              "The administrative brief explains how the office moves draft entries from a working list into the public register.",
+              "Readers may consult the public index to follow changes to a notice.",
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link."
+            ],
+            "summaryWords": 113,
+            "sourceWords": 567,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "summary-17",
+          "task": "summary",
+          "rouge1": 0.05925925925925926,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "The records team then makes its usual copy of the public version. Readers can continue to find earlier notices through the archive page. The heading appears once on the public index and once at the top of the decision page. Readers may consult the public index to follow changes to a notice. Staff record formatting issues in a separate list. If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link. An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published.",
+            "excerpts": [
+              "The records team then makes its usual copy of the public version.",
+              "Readers can continue to find earlier notices through the archive page.",
+              "The heading appears once on the public index and once at the top of the decision page.",
+              "Readers may consult the public index to follow changes to a notice.",
+              "Staff record formatting issues in a separate list.",
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published."
+            ],
+            "summaryWords": 114,
+            "sourceWords": 565,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "summary-18",
+          "task": "summary",
+          "rouge1": 0.14492753623188406,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "The heading appears once on the public index and once at the top of the decision page. Readers may consult the public index to follow changes to a notice. Staff record formatting issues in a separate list. If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link. An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published. The records team then makes its usual copy of the public version. Readers can continue to find earlier notices through the archive page.",
+            "excerpts": [
+              "The heading appears once on the public index and once at the top of the decision page.",
+              "Readers may consult the public index to follow changes to a notice.",
+              "Staff record formatting issues in a separate list.",
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published.",
+              "The records team then makes its usual copy of the public version.",
+              "Readers can continue to find earlier notices through the archive page."
+            ],
+            "summaryWords": 114,
+            "sourceWords": 568,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "summary-19",
+          "task": "summary",
+          "rouge1": 0.10294117647058823,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "The administrative brief explains how the office moves draft entries from a working list into the public register. Readers may consult the public index to follow changes to a notice. If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link. An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published. The records team then makes its usual copy of the public version. The heading appears once on the public index and once at the top of the decision page.",
+            "excerpts": [
+              "The administrative brief explains how the office moves draft entries from a working list into the public register.",
+              "Readers may consult the public index to follow changes to a notice.",
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published.",
+              "The records team then makes its usual copy of the public version.",
+              "The heading appears once on the public index and once at the top of the decision page."
+            ],
+            "summaryWords": 113,
+            "sourceWords": 567,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "summary-20",
+          "task": "summary",
+          "rouge1": 0.11764705882352941,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "Readers may consult the public index to follow changes to a notice. If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link. An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published. The records team then makes its usual copy of the public version. The heading appears once on the public index and once at the top of the decision page. The administrative brief explains how the office moves draft entries from a working list into the public register.",
+            "excerpts": [
+              "Readers may consult the public index to follow changes to a notice.",
+              "If the agenda entry points to a file that has moved, a member of staff can locate the original entry through the public register and restore the correct link.",
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published.",
+              "The records team then makes its usual copy of the public version.",
+              "The heading appears once on the public index and once at the top of the decision page.",
+              "The administrative brief explains how the office moves draft entries from a working list into the public register."
+            ],
+            "summaryWords": 113,
+            "sourceWords": 567,
+            "mode": "baseline",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        }
+      ]
+    },
+    {
+      "mode": "model",
+      "model": "qwen2.5:7b",
+      "acronymItems": 80,
+      "summaryItems": 20,
+      "acronymExactMatch": 0.95,
+      "ambiguousExactMatch": 0.9,
+      "rouge1F1": 0.156,
+      "extractiveSourceMismatchRate": 0,
+      "keySentenceCoverage": 0,
+      "allSummariesWithin120Words": true,
+      "meanDecodeTokensPerSecond": 5.818,
+      "rows": [
+        {
+          "id": "QR-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "QR",
+                "label": "Qualitative Requirements",
+                "meaning": "The requirements used to describe what a procurement must satisfy."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 0.9386238450549491,
+            "durationMs": 15352
+          }
+        },
+        {
+          "id": "QR-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "QR",
+                "label": "Qualitative Requirements",
+                "meaning": "The requirements used to describe what a procurement must satisfy."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 0.8335417418648516,
+            "durationMs": 9911
+          }
+        },
+        {
+          "id": "QR-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "QR",
+                "label": "Qualitative Requirements",
+                "meaning": "The requirements used to describe what a procurement must satisfy."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 0.8406970269660538,
+            "durationMs": 9279
+          }
+        },
+        {
+          "id": "QR-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "QR",
+                "label": "Qualitative Requirements",
+                "meaning": "The requirements used to describe what a procurement must satisfy."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 0.8172899286289715,
+            "durationMs": 9877
+          }
+        },
+        {
+          "id": "QR-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "QR"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "QR-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "QR"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "QR-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "QR"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "QR-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "QR",
+                "label": "Qualitative Requirements",
+                "meaning": "The requirements used to describe what a procurement must satisfy."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 0.8065987989705166,
+            "durationMs": 10056
+          }
+        },
+        {
+          "id": "AoN-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "AoN",
+                "label": "Acceptance of Necessity",
+                "meaning": "The approval that recognises a procurement need."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 0.7661001207701225,
+            "durationMs": 11490
+          }
+        },
+        {
+          "id": "AoN-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "AoN",
+                "label": "Acceptance of Necessity",
+                "meaning": "The approval that recognises a procurement need."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 0.7666514174793161,
+            "durationMs": 11530
+          }
+        },
+        {
+          "id": "AoN-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "AoN",
+                "label": "Acceptance of Necessity",
+                "meaning": "The approval that recognises a procurement need."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 0.7838022541305075,
+            "durationMs": 11232
+          }
+        },
+        {
+          "id": "AoN-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "AoN",
+                "label": "Acceptance of Necessity",
+                "meaning": "The approval that recognises a procurement need."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 0.7622023585746179,
+            "durationMs": 11451
+          }
+        },
+        {
+          "id": "AoN-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "AoN"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "AoN-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "AoN"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "AoN-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": false,
+          "output": {
+            "matches": [
+              {
+                "key": "AoN",
+                "label": "Acceptance of Necessity",
+                "meaning": "The approval that recognises a procurement need."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 0.7579041498648514,
+            "durationMs": 11402
+          }
+        },
+        {
+          "id": "AoN-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "AoN",
+                "label": "Acceptance of Necessity",
+                "meaning": "The approval that recognises a procurement need."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 1.2619488781051726,
+            "durationMs": 8986
+          }
+        },
+        {
+          "id": "GSQR-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "GSQR",
+                "label": "General Staff Qualitative Requirements",
+                "meaning": "Requirements documented by the General Staff for a procurement."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.306163977334868,
+            "durationMs": 4264
+          }
+        },
+        {
+          "id": "GSQR-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "GSQR",
+                "label": "General Staff Qualitative Requirements",
+                "meaning": "Requirements documented by the General Staff for a procurement."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.51851721442879,
+            "durationMs": 4494
+          }
+        },
+        {
+          "id": "GSQR-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "GSQR",
+                "label": "General Staff Qualitative Requirements",
+                "meaning": "Requirements documented by the General Staff for a procurement."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.229150563010799,
+            "durationMs": 4642
+          }
+        },
+        {
+          "id": "GSQR-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "GSQR",
+                "label": "General Staff Qualitative Requirements",
+                "meaning": "Requirements documented by the General Staff for a procurement."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.899698148279568,
+            "durationMs": 4476
+          }
+        },
+        {
+          "id": "GSQR-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "GSQR"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "GSQR-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "GSQR"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "GSQR-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "GSQR",
+                "label": "General Staff Qualitative Requirements",
+                "meaning": "Requirements documented by the General Staff for a procurement."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.792787786911961,
+            "durationMs": 4610
+          }
+        },
+        {
+          "id": "GSQR-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "GSQR",
+                "label": "General Staff Qualitative Requirements",
+                "meaning": "Requirements documented by the General Staff for a procurement."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.208597077900084,
+            "durationMs": 5094
+          }
+        },
+        {
+          "id": "ToT-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "ToT",
+                "label": "Transfer of Technology",
+                "meaning": "An arrangement to transfer technology between parties."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.6333237254503885,
+            "durationMs": 4383
+          }
+        },
+        {
+          "id": "ToT-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "ToT",
+                "label": "Transfer of Technology",
+                "meaning": "An arrangement to transfer technology between parties."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.978397098920625,
+            "durationMs": 4036
+          }
+        },
+        {
+          "id": "ToT-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "ToT",
+                "label": "Transfer of Technology",
+                "meaning": "An arrangement to transfer technology between parties."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.21260760231443,
+            "durationMs": 4331
+          }
+        },
+        {
+          "id": "ToT-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "ToT",
+                "label": "Transfer of Technology",
+                "meaning": "An arrangement to transfer technology between parties."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.4175630031991115,
+            "durationMs": 4275
+          }
+        },
+        {
+          "id": "ToT-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "ToT"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "ToT-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "ToT"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "ToT-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": false,
+          "output": {
+            "matches": [
+              {
+                "key": "ToT",
+                "label": "Transfer of Technology",
+                "meaning": "An arrangement to transfer technology between parties."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.293947024990422,
+            "durationMs": 4986
+          }
+        },
+        {
+          "id": "ToT-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "ToT",
+                "label": "Transfer of Technology",
+                "meaning": "An arrangement to transfer technology between parties."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.974499402864216,
+            "durationMs": 4475
+          }
+        },
+        {
+          "id": "RFI-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFI",
+                "label": "Request for Information",
+                "meaning": "A request used to collect information from potential suppliers."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.148042424735405,
+            "durationMs": 4529
+          }
+        },
+        {
+          "id": "RFI-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFI",
+                "label": "Request for Information",
+                "meaning": "A request used to collect information from potential suppliers."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.649412938425817,
+            "durationMs": 4576
+          }
+        },
+        {
+          "id": "RFI-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFI",
+                "label": "Request for Information",
+                "meaning": "A request used to collect information from potential suppliers."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.704187620734554,
+            "durationMs": 4427
+          }
+        },
+        {
+          "id": "RFI-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFI",
+                "label": "Request for Information",
+                "meaning": "A request used to collect information from potential suppliers."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.232657424813685,
+            "durationMs": 4152
+          }
+        },
+        {
+          "id": "RFI-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "RFI"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFI-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "RFI"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFI-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": false,
+          "output": {
+            "matches": [
+              {
+                "key": "RFI",
+                "label": "Request for Information",
+                "meaning": "A request used to collect information from potential suppliers."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.2819296617265845,
+            "durationMs": 4308
+          }
+        },
+        {
+          "id": "RFI-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFI",
+                "label": "Request for Information",
+                "meaning": "A request used to collect information from potential suppliers."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.9418828800203105,
+            "durationMs": 4496
+          }
+        },
+        {
+          "id": "RFP-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFP",
+                "label": "Request for Proposal",
+                "meaning": "A formal request inviting suppliers to submit proposals."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.500693702676658,
+            "durationMs": 4348
+          }
+        },
+        {
+          "id": "RFP-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFP",
+                "label": "Request for Proposal",
+                "meaning": "A formal request inviting suppliers to submit proposals."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.321970522505185,
+            "durationMs": 4213
+          }
+        },
+        {
+          "id": "RFP-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFP",
+                "label": "Request for Proposal",
+                "meaning": "A formal request inviting suppliers to submit proposals."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.144711420018774,
+            "durationMs": 4278
+          }
+        },
+        {
+          "id": "RFP-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFP",
+                "label": "Request for Proposal",
+                "meaning": "A formal request inviting suppliers to submit proposals."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.632889604957899,
+            "durationMs": 4335
+          }
+        },
+        {
+          "id": "RFP-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "RFP"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFP-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "RFP"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFP-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "RFP"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "RFP-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "RFP",
+                "label": "Request for Proposal",
+                "meaning": "A formal request inviting suppliers to submit proposals."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.18177619349847,
+            "durationMs": 4195
+          }
+        },
+        {
+          "id": "L1-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "L1",
+                "label": "Lowest Evaluated Bidder",
+                "meaning": "Shorthand for the bidder ranked lowest under the applicable evaluation criteria."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.3506462398558625,
+            "durationMs": 4515
+          }
+        },
+        {
+          "id": "L1-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "L1",
+                "label": "Lowest Evaluated Bidder",
+                "meaning": "Shorthand for the bidder ranked lowest under the applicable evaluation criteria."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.487941112626771,
+            "durationMs": 4267
+          }
+        },
+        {
+          "id": "L1-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "L1",
+                "label": "Lowest Evaluated Bidder",
+                "meaning": "Shorthand for the bidder ranked lowest under the applicable evaluation criteria."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.660172138837055,
+            "durationMs": 4259
+          }
+        },
+        {
+          "id": "L1-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "L1",
+                "label": "Lowest Evaluated Bidder",
+                "meaning": "Shorthand for the bidder ranked lowest under the applicable evaluation criteria."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.06696686350415,
+            "durationMs": 4403
+          }
+        },
+        {
+          "id": "L1-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "L1"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "L1-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "L1"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "L1-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "L1"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "L1-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "L1",
+                "label": "Lowest Evaluated Bidder",
+                "meaning": "Shorthand for the bidder ranked lowest under the applicable evaluation criteria."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.467683912702363,
+            "durationMs": 4543
+          }
+        },
+        {
+          "id": "DAP-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "DAP",
+                "label": "Defence Acquisition Procedure",
+                "meaning": "The published procedure for defence acquisitions in India."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.108937918893382,
+            "durationMs": 5191
+          }
+        },
+        {
+          "id": "DAP-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "DAP",
+                "label": "Defence Acquisition Procedure",
+                "meaning": "The published procedure for defence acquisitions in India."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 5.93562162579355,
+            "durationMs": 4955
+          }
+        },
+        {
+          "id": "DAP-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "DAP",
+                "label": "Defence Acquisition Procedure",
+                "meaning": "The published procedure for defence acquisitions in India."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.093278173859508,
+            "durationMs": 5391
+          }
+        },
+        {
+          "id": "DAP-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "DAP",
+                "label": "Defence Acquisition Procedure",
+                "meaning": "The published procedure for defence acquisitions in India."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.117006356957085,
+            "durationMs": 5282
+          }
+        },
+        {
+          "id": "DAP-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "DAP"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "DAP-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "DAP"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "DAP-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": false,
+          "output": {
+            "matches": [
+              {
+                "key": "DAP",
+                "label": "Defence Acquisition Procedure",
+                "meaning": "The published procedure for defence acquisitions in India."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.890576957131505,
+            "durationMs": 4777
+          }
+        },
+        {
+          "id": "DAP-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "DAP",
+                "label": "Defence Acquisition Procedure",
+                "meaning": "The published procedure for defence acquisitions in India."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 5.161264861228879,
+            "durationMs": 4986
+          }
+        },
+        {
+          "id": "MoD-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "MoD",
+                "label": "Ministry of Defence",
+                "meaning": "The Government of India ministry responsible for defence administration."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 5.718418438164874,
+            "durationMs": 5375
+          }
+        },
+        {
+          "id": "MoD-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "MoD",
+                "label": "Ministry of Defence",
+                "meaning": "The Government of India ministry responsible for defence administration."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.442921734344254,
+            "durationMs": 4690
+          }
+        },
+        {
+          "id": "MoD-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "MoD",
+                "label": "Ministry of Defence",
+                "meaning": "The Government of India ministry responsible for defence administration."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.995325684203917,
+            "durationMs": 4374
+          }
+        },
+        {
+          "id": "MoD-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "MoD",
+                "label": "Ministry of Defence",
+                "meaning": "The Government of India ministry responsible for defence administration."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.11167446421192,
+            "durationMs": 4547
+          }
+        },
+        {
+          "id": "MoD-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "MoD"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "MoD-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "MoD"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "MoD-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "MoD",
+                "label": "Ministry of Defence",
+                "meaning": "The Government of India ministry responsible for defence administration."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.028013735842303,
+            "durationMs": 5222
+          }
+        },
+        {
+          "id": "MoD-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "MoD",
+                "label": "Ministry of Defence",
+                "meaning": "The Government of India ministry responsible for defence administration."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.626861793958331,
+            "durationMs": 4925
+          }
+        },
+        {
+          "id": "IPR-1",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "IPR",
+                "label": "Intellectual Property Rights",
+                "meaning": "Rights relating to intellectual property referenced in procurement or contracts."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.654699927941287,
+            "durationMs": 4245
+          }
+        },
+        {
+          "id": "IPR-2",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "IPR",
+                "label": "Intellectual Property Rights",
+                "meaning": "Rights relating to intellectual property referenced in procurement or contracts."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.065239471713851,
+            "durationMs": 4561
+          }
+        },
+        {
+          "id": "IPR-3",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "IPR",
+                "label": "Intellectual Property Rights",
+                "meaning": "Rights relating to intellectual property referenced in procurement or contracts."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.599668564909036,
+            "durationMs": 4334
+          }
+        },
+        {
+          "id": "IPR-4",
+          "task": "acronyms",
+          "ambiguous": false,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "IPR",
+                "label": "Intellectual Property Rights",
+                "meaning": "Rights relating to intellectual property referenced in procurement or contracts."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.0800641149081756,
+            "durationMs": 4429
+          }
+        },
+        {
+          "id": "IPR-5",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "IPR"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "IPR-6",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [],
+            "unresolved": [
+              "IPR"
+            ],
+            "mode": "model",
+            "model": null,
+            "tokensPerSecond": null,
+            "durationMs": 0
+          }
+        },
+        {
+          "id": "IPR-7",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "IPR",
+                "label": "Intellectual Property Rights",
+                "meaning": "Rights relating to intellectual property referenced in procurement or contracts."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.477648940910414,
+            "durationMs": 4563
+          }
+        },
+        {
+          "id": "IPR-8",
+          "task": "acronyms",
+          "ambiguous": true,
+          "exact": true,
+          "output": {
+            "matches": [
+              {
+                "key": "IPR",
+                "label": "Intellectual Property Rights",
+                "meaning": "Rights relating to intellectual property referenced in procurement or contracts."
+              }
+            ],
+            "unresolved": [],
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.143602945209273,
+            "durationMs": 4779
+          }
+        },
+        {
+          "id": "summary-1",
+          "task": "summary",
+          "rouge1": 0.1643835616438356,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "The administrative brief explains how the office moves draft entries from a working list into the public register. Staff check the heading against the archive index, compare the title with the previous notice, and preserve a record of the page on which the draft first appeared.",
+            "excerpts": [
+              "The administrative brief explains how the office moves draft entries from a working list into the public register.",
+              "Staff check the heading against the archive index, compare the title with the previous notice, and preserve a record of the page on which the draft first appeared."
+            ],
+            "summaryWords": 46,
+            "sourceWords": 572,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.6516881440176405,
+            "durationMs": 44818
+          }
+        },
+        {
+          "id": "summary-2",
+          "task": "summary",
+          "rouge1": 0.09090909090909091,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "For routine document maintenance, a staff member records the source file name, the publication date and the revision marker in the internal checklist. Another reviewer compares those entries with the front page and signs the checklist after confirming that the two sets of records agree.",
+            "excerpts": [
+              "For routine document maintenance, a staff member records the source file name, the publication date and the revision marker in the internal checklist.",
+              "Another reviewer compares those entries with the front page and signs the checklist after confirming that the two sets of records agree."
+            ],
+            "summaryWords": 45,
+            "sourceWords": 566,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.858031328817586,
+            "durationMs": 46088
+          }
+        },
+        {
+          "id": "summary-3",
+          "task": "summary",
+          "rouge1": 0.11538461538461539,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "Readers may consult the public index to follow changes to a notice. The register groups notices under their original reference number, with subsequent corrections recorded beneath the first listing.",
+            "excerpts": [
+              "Readers may consult the public index to follow changes to a notice.",
+              "The register groups notices under their original reference number, with subsequent corrections recorded beneath the first listing."
+            ],
+            "summaryWords": 29,
+            "sourceWords": 567,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.571525673230801,
+            "durationMs": 42530
+          }
+        },
+        {
+          "id": "summary-4",
+          "task": "summary",
+          "rouge1": 0.125,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "The office uses a standard naming format for the register and for any explanatory attachments. Reviewers may retain a print copy so they can compare proposed text with the final posting.",
+            "excerpts": [
+              "The office uses a standard naming format for the register and for any explanatory attachments.",
+              "Reviewers may retain a print copy so they can compare proposed text with the final posting."
+            ],
+            "summaryWords": 31,
+            "sourceWords": 561,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.402543705003577,
+            "durationMs": 45145
+          }
+        },
+        {
+          "id": "summary-5",
+          "task": "summary",
+          "rouge1": 0.17543859649122806,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "The staff guide asks reviewers to check that tables can be read on small screens before publishing a document. Where an attachment has repeated columns, the reviewer checks the headings against the original table.",
+            "excerpts": [
+              "The staff guide asks reviewers to check that tables can be read on small screens before publishing a document.",
+              "Where an attachment has repeated columns, the reviewer checks the headings against the original table."
+            ],
+            "summaryWords": 34,
+            "sourceWords": 567,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.560253953553959,
+            "durationMs": 45379
+          }
+        },
+        {
+          "id": "summary-6",
+          "task": "summary",
+          "rouge1": 0.11538461538461539,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "For joint meetings, an administrator records the topic in the shared calendar and lists the relevant files in the agenda. The supporting paperwork remains available to the records team after the meeting.",
+            "excerpts": [
+              "For joint meetings, an administrator records the topic in the shared calendar and lists the relevant files in the agenda.",
+              "The supporting paperwork remains available to the records team after the meeting."
+            ],
+            "summaryWords": 32,
+            "sourceWords": 564,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.930621216148604,
+            "durationMs": 44589
+          }
+        },
+        {
+          "id": "summary-7",
+          "task": "summary",
+          "rouge1": 0.13333333333333333,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published.",
+            "excerpts": [
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published."
+            ],
+            "summaryWords": 25,
+            "sourceWords": 564,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.608537362572062,
+            "durationMs": 44393
+          }
+        },
+        {
+          "id": "summary-8",
+          "task": "summary",
+          "rouge1": 0.13559322033898305,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "At the close of a routine review, the secretary confirms that the listed attachments are present and that the headings follow the published style. The records team then makes its usual copy of the public version.",
+            "excerpts": [
+              "At the close of a routine review, the secretary confirms that the listed attachments are present and that the headings follow the published style.",
+              "The records team then makes its usual copy of the public version."
+            ],
+            "summaryWords": 36,
+            "sourceWords": 567,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.376420019173511,
+            "durationMs": 42968
+          }
+        },
+        {
+          "id": "summary-9",
+          "task": "summary",
+          "rouge1": 0.2,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "The administrative team keeps the index in a consistent order so readers can follow a thread of related material. A reviewer may consult neighbouring entries for formatting conventions, but the decision for each notice is recorded on its own page.",
+            "excerpts": [
+              "The administrative team keeps the index in a consistent order so readers can follow a thread of related material.",
+              "A reviewer may consult neighbouring entries for formatting conventions, but the decision for each notice is recorded on its own page."
+            ],
+            "summaryWords": 40,
+            "sourceWords": 564,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.692238169733748,
+            "durationMs": 43078
+          }
+        },
+        {
+          "id": "summary-10",
+          "task": "summary",
+          "rouge1": 0.18181818181818182,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "The administrative brief explains how the office moves draft entries from a working list into the public register. Staff check the heading against the archive index, compare the title with the previous notice, and preserve a record of the page on which the draft first appeared.",
+            "excerpts": [
+              "The administrative brief explains how the office moves draft entries from a working list into the public register.",
+              "Staff check the heading against the archive index, compare the title with the previous notice, and preserve a record of the page on which the draft first appeared."
+            ],
+            "summaryWords": 46,
+            "sourceWords": 564,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.517409211699263,
+            "durationMs": 44167
+          }
+        },
+        {
+          "id": "summary-11",
+          "task": "summary",
+          "rouge1": 0.11764705882352941,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "For routine document maintenance, a staff member records the source file name, the publication date and the revision marker in the internal checklist. Another reviewer compares those entries with the front page and signs the checklist after confirming that the two sets of records agree.",
+            "excerpts": [
+              "For routine document maintenance, a staff member records the source file name, the publication date and the revision marker in the internal checklist.",
+              "Another reviewer compares those entries with the front page and signs the checklist after confirming that the two sets of records agree."
+            ],
+            "summaryWords": 45,
+            "sourceWords": 567,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.226064427119421,
+            "durationMs": 43082
+          }
+        },
+        {
+          "id": "summary-12",
+          "task": "summary",
+          "rouge1": 0.12,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "Readers may consult the public index to follow changes to a notice. The register groups notices under their original reference number, with subsequent corrections recorded beneath the first listing.",
+            "excerpts": [
+              "Readers may consult the public index to follow changes to a notice.",
+              "The register groups notices under their original reference number, with subsequent corrections recorded beneath the first listing."
+            ],
+            "summaryWords": 29,
+            "sourceWords": 565,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 5.798680012449907,
+            "durationMs": 44367
+          }
+        },
+        {
+          "id": "summary-13",
+          "task": "summary",
+          "rouge1": 0.11538461538461539,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "The office uses a standard naming format for the register and for any explanatory attachments. Reviewers may retain a print copy so they can compare proposed text with the final posting.",
+            "excerpts": [
+              "The office uses a standard naming format for the register and for any explanatory attachments.",
+              "Reviewers may retain a print copy so they can compare proposed text with the final posting."
+            ],
+            "summaryWords": 31,
+            "sourceWords": 565,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.016122975760103,
+            "durationMs": 42755
+          }
+        },
+        {
+          "id": "summary-14",
+          "task": "summary",
+          "rouge1": 0.1509433962264151,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "The staff guide asks reviewers to check that tables can be read on small screens before publishing a document. Where an attachment has repeated columns, the reviewer checks the headings against the original table.",
+            "excerpts": [
+              "The staff guide asks reviewers to check that tables can be read on small screens before publishing a document.",
+              "Where an attachment has repeated columns, the reviewer checks the headings against the original table."
+            ],
+            "summaryWords": 34,
+            "sourceWords": 563,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.542869647994041,
+            "durationMs": 42923
+          }
+        },
+        {
+          "id": "summary-15",
+          "task": "summary",
+          "rouge1": 0.2545454545454545,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "For joint meetings, an administrator records the topic in the shared calendar and lists the relevant files in the agenda. The supporting paperwork remains available to the records team after the meeting.",
+            "excerpts": [
+              "For joint meetings, an administrator records the topic in the shared calendar and lists the relevant files in the agenda.",
+              "The supporting paperwork remains available to the records team after the meeting."
+            ],
+            "summaryWords": 32,
+            "sourceWords": 566,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.552977974190983,
+            "durationMs": 42442
+          }
+        },
+        {
+          "id": "summary-16",
+          "task": "summary",
+          "rouge1": 0.25,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "An appendix explains that the public register and the working checklist serve different audiences. The public register provides a dated account of what was published.",
+            "excerpts": [
+              "An appendix explains that the public register and the working checklist serve different audiences.",
+              "The public register provides a dated account of what was published."
+            ],
+            "summaryWords": 25,
+            "sourceWords": 567,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 7.241111255642125,
+            "durationMs": 42880
+          }
+        },
+        {
+          "id": "summary-17",
+          "task": "summary",
+          "rouge1": 0.10526315789473684,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "At the close of a routine review, the secretary confirms that the listed attachments are present and that the headings follow the published style. The records team then makes its usual copy of the public version.",
+            "excerpts": [
+              "At the close of a routine review, the secretary confirms that the listed attachments are present and that the headings follow the published style.",
+              "The records team then makes its usual copy of the public version."
+            ],
+            "summaryWords": 36,
+            "sourceWords": 565,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.532830797793678,
+            "durationMs": 43768
+          }
+        },
+        {
+          "id": "summary-18",
+          "task": "summary",
+          "rouge1": 0.15625,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "The administrative team keeps the index in a consistent order so readers can follow a thread of related material. A reviewer may consult neighbouring entries for formatting conventions, but the decision for each notice is recorded on its own page.",
+            "excerpts": [
+              "The administrative team keeps the index in a consistent order so readers can follow a thread of related material.",
+              "A reviewer may consult neighbouring entries for formatting conventions, but the decision for each notice is recorded on its own page."
+            ],
+            "summaryWords": 40,
+            "sourceWords": 568,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 6.977151018854594,
+            "durationMs": 41822
+          }
+        },
+        {
+          "id": "summary-19",
+          "task": "summary",
+          "rouge1": 0.2028985507246377,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "The administrative brief explains how the office moves draft entries from a working list into the public register. Staff check the heading against the archive index, compare the title with the previous notice, and preserve a record of the page on which the draft first appeared.",
+            "excerpts": [
+              "The administrative brief explains how the office moves draft entries from a working list into the public register.",
+              "Staff check the heading against the archive index, compare the title with the previous notice, and preserve a record of the page on which the draft first appeared."
+            ],
+            "summaryWords": 46,
+            "sourceWords": 567,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 1.1007361367194652,
+            "durationMs": 48708
+          }
+        },
+        {
+          "id": "summary-20",
+          "task": "summary",
+          "rouge1": 0.20588235294117646,
+          "sourceMismatch": false,
+          "keySentenceCoverage": 0,
+          "withinBudget": true,
+          "output": {
+            "summary": "For routine document maintenance, a staff member records the source file name, the publication date and the revision marker in the internal checklist. Another reviewer compares those entries with the front page and signs the checklist after confirming that the two sets of records agree.",
+            "excerpts": [
+              "For routine document maintenance, a staff member records the source file name, the publication date and the revision marker in the internal checklist.",
+              "Another reviewer compares those entries with the front page and signs the checklist after confirming that the two sets of records agree."
+            ],
+            "summaryWords": 45,
+            "sourceWords": 567,
+            "mode": "model",
+            "model": "qwen2.5:7b",
+            "tokensPerSecond": 5.030682948597611,
+            "durationMs": 47613
+          }
+        }
+      ]
+    }
+  ]
+}
