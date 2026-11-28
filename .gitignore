@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+reports/
+model-output/
+__pycache__/
+models/qwen-base.gguf
+.env.*
+.vercel/
+.netlify/
