@@ -4,6 +4,8 @@ A React and Express application for explaining abbreviations and summarising ope
 
 ## Public demo deployment
 
+[Open the live browser demo](https://offline-procurement-document-assist.vercel.app/).
+
 The hosted build runs both JavaScript tools directly in the browser. Visitors can paste text, find acronyms, generate summaries, and copy results without sending document text to a server. For the trained Qwen mode, run the local version below.
 
 Vercel reads `vercel.json`. Import this repository as a Vite project, with the repository root as its root directory. The configured build is `npm run build:hosted` and output is `dist`. Netlify can use the same repository with the included `netlify.toml`. The public build needs no environment variables.
@@ -12,10 +14,9 @@ To preview it locally, run `npm run build:hosted` and `npx vite preview`. Use a 
 
 ## Windows setup
 
-Install Node.js 22 or later. Extract the project into your chosen folder. Open PowerShell and run:
+Install Node.js 22 or later. Clone or extract the repository, then open PowerShell in the project folder and run:
 
 ```powershell
-Set-Location "D:\Full Stack Web Development\Explore Ai\Offline Procurement Document Assistant"
 npm.cmd ci
 npm.cmd run build
 npm.cmd start
@@ -23,19 +24,19 @@ npm.cmd start
 
 Open [http://127.0.0.1:4173](http://127.0.0.1:4173). Choose a tool, click **Load example**, then **Find acronyms** or **Summarise**. The demo inputs are fictional. Dependency installation downloads packages once. The baseline then runs offline. To edit with hot reload, stop the production server and use `npm run dev`, then open the Vite address shown in the terminal.
 
-## কী হচ্ছে, কেন হচ্ছে
+## How the application works
 
-| File | সহজ ব্যাখ্যা |
+| File | Responsibility |
 |---|---|
-| `src/main.jsx` | React-এ user text paste করে। Button চাপলে JSON format-এ Express API-তে পাঠায়। |
-| `server/index.js` | Express text ও mode যাচাই করে। তারপর analysis function চালিয়ে JSON result পাঠায়। |
-| `data/glossary.json` | Acronym, full form ও simple meaning-এর local glossary। ছোট এই project-এ MongoDB বসানোর দরকার পড়েনি। |
-| `server/engine.js` | Rules দেখে acronym-এর procurement context আছে কি না। Summary-র জন্য source sentence rank করে, ১২০ শব্দের সীমার মধ্যে রাখে। |
-| `server/model.js` | Local model service চালু থাকলে Express একই কাজের জন্য local model-কে ranking বা acronym selection করতে দেয়। Model শুধু candidate ID বেছে দেয়। |
-| `data/test-set.json` | কোন input-এ কী output আশা করি, সেই ১০০টি উদাহরণ। |
-| `scripts/evaluate.js` | Expected আর actual output তুলনা করে score লেখে। |
+| `src/main.jsx` | Renders the React interface. The hosted build processes text in the browser. The local build sends the input to the Express API as JSON. |
+| `server/index.js` | Validates the input and processing mode, runs the analysis, and returns the result as JSON. |
+| `data/glossary.json` | Stores supported acronyms, their full forms, and plain-English meanings. The application does not require a database. |
+| `server/engine.js` | Checks the procurement context, matches acronyms, and ranks source sentences for summaries of up to 120 words. |
+| `server/model.js` | Sends a list of candidates to the local model service. The model selects candidate IDs, which the application validates before displaying results. |
+| `data/test-set.json` | Contains 100 synthetic benchmark items with expected outputs, plus a separate set of scope checks. |
+| `scripts/evaluate.js` | Compares results with the expected outputs and writes the evaluation metrics. |
 
-**Interview-এ সহজ করে বলো।** “React sends the input to Express. Express checks the document scope and builds a list of candidates. The JavaScript rules or the local model select candidates, and the server formats the final answer. The summary uses sentences from the original text so the reader can verify every line.”
+Summaries use sentences from the original document so readers can verify each excerpt against its source.
 
 ## Run the included trained model on Windows
 
